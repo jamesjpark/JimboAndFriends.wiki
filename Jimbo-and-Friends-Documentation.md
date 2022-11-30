@@ -6,10 +6,30 @@ Your username will be public to other users, but no one will have access to your
 
 # 2. Login
 
-When you first access the [website](https://jimbo-and-buddies.herokuapp.com/), you are greeted with a login page initially. Here you can enter your username, password, and userID. If any of these are incorrect, you will not be able to login and will also get a popup saying that you have entered your information incorrectly. We unfortunately cannot tell you which information you entered incorrectly to ensure the security of other user's accounts. 
+When you first access the [website](https://jimbo-and-buddies.herokuapp.com/), you are greeted with a login page initially. Here you can enter your username, password, and userID. If any of these are incorrect, you will not be able to login and will also get a popup saying that you have entered your information incorrectly. We, unfortunately, cannot tell you which information you entered incorrectly to ensure the security of other users' accounts. 
 
 If your information is entered correctly, you will be logged in and get a popup indicating a successful login.
 
-# 3.1 Projects
+# 3 Projects
 
-## 3.2 HWSets and Checking In/Out
+After a successful login, you will be directed to the projects page. Here you will have the ability to not only view other projects and work with them, but also create your own projects.
+
+## 3.1 Adding a Project
+
+### 3.11 Project Name
+
+In order to add a project, you must assign a project name. Feel free to name your project anything you would like as long as it abides by community guidelines.
+
+### 3.12 Project ID
+
+You are also required to assign an ID to the project you are adding. This ID must be strictly numeric. If this ID already exists, you will be shown an error saying that the ID already exists, and you will need to choose a different ID.
+
+### 3.13 Description
+
+You are also able to add a description to your project to help other users learn more about it. Again, feel free to use anything you would like for the description as long as it abides by community guidelines.
+
+### 3.14 Authorized Users
+
+If you would like another user to be an authorized user for the project you are adding, please indicate those users here.
+
+## 3.2 Working With Other Projects
