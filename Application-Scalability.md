@@ -11,7 +11,7 @@
     * Compress information within our documents
     * Add a custom method to search through documents faster
     * Ex: Add an extra attribute that contains the numeric value of the first letter of a username/project (a=1, b=2, c=3, etc.), so we only have to search through projects/usernames that contain the first correct letter
-![Screen Shot 2022-11-30 at 5 33 22 PM](https://user-images.githubuserconte
+![Screen Shot 2022-11-30 at 5 33 22 PM](https://user-images.githubusercontent.com/61858661/204930631-f6c1c913-dc9e-4719-973f-b743242fc349.png)
 ![Screen Shot 2022-11-30 at 5 33 57 PM](https://user-images.githubusercontent.com/61858661/204930709-02fed718-4b8f-4944-89b9-c2edd051da5d.png)
-nt.com/61858661/204930631-f6c1c913-dc9e-4719-973f-b743242fc349.png)
+
 
