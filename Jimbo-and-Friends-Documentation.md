@@ -10,4 +10,6 @@ When you first access the [website](https://jimbo-and-buddies.herokuapp.com/), y
 
 If your information is entered correctly, you will be logged in and get a popup indicating a successful login.
 
-# 3. Projects
+# 3.1 Projects
+
+## 3.2 HWSets and Checking In/Out
