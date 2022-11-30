@@ -1,9 +1,11 @@
 # Web UI Scalability
+* Creating components in React has by far helped the most with scalability in our Web UI
+* Components created: HWSet, Join, Login, Popups, Projects, ProjectsForm, ProjectsList, SignUp
+
+# Database Scalability
 * We chose to use MongoDB for our DB and organized our DB into 2 collections: projects and users
 * In the project collection we have a different document for each different project and its relevant information
 * In each user collection we have a different document containing the user’s username and encrypted password and userID
-
-# Database Scalability
 * By having our information organized as such, we are able to add as many projects and users to the database and pull information from these documents reusing the code to add/get information
 * As our collections gets larger, it will get slower to search through it, but we can do a few things to increase scalability and speed:
     * Compress information within our documents
