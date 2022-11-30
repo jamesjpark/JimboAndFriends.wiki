@@ -32,4 +32,12 @@ You are also able to add a description to your project to help other users learn
 
 If you would like another user to be an authorized user for the project you are adding, please indicate those users here.
 
-## 3.2 Working With Other Projects
+## 3.2 Working With Existing Projects
+
+### 3.21 HWSet
+
+If you would like to check in or checkout hardware for a project, please type in the amount you would like to check in or check out in the HWSet you want to take from or add to. Then click check in or check out to update the quantity. Please note that you will not be able to check our more hardware than available or check in more hardware such that the total would exceed 100.
+
+### 3.22 Join/Leave Project
+
+If you would like join a project and work with it, please click the join button for the project. If you are no longer planning on working with a project, please click the leave button.
