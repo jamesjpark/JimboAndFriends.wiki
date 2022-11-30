@@ -1,5 +1,4 @@
-
-Frontend Testing
+# Frontend Testing
 * For unit testing with JEST in javascript of the web application there are a lot of different components to test
 * We have a login, signup, and project pages
 * For the login page we have 3 inputs and 2 buttons; For unit testing of these elements we can mock test the function called when clicking login and signup buttons
@@ -10,7 +9,7 @@ Frontend Testing
 * For coverage of most of the code it is needed to test these functions individually.
 * A lot of these functions however use axios/api calls so we can test this in pytest
 
-Backend Testing
+# Backend Testing
 * API Testing with Pytest
 * Unit testing for these components is similar to testing login, signup, and project pages as they are elements used within those pages
 * For API testing in Pytest we would have to call the API and check if it returns the correct data
