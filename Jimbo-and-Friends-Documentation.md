@@ -12,9 +12,11 @@ If your information is entered correctly, you will be logged in and get a popup 
 
 # 3 Projects
 
-After a successful login, you will be directed to the projects page. Here you will have the ability to not only view other projects and work with them, but also create your own projects.
+After a successful login, you will be directed to the projects page. Here you will have the ability to not only view other projects and work with them but also create your own projects.
 
 ## 3.1 Adding a Project
+
+Adding a project is simple, but there are few things you must be aware of. Please note the restrictions on project ID described in section 3.12.
 
 ### 3.11 Project Name
 
@@ -34,10 +36,12 @@ If you would like another user to be an authorized user for the project you are 
 
 ## 3.2 Working With Existing Projects
 
+The application is structured to show existing projects similar to tweets in a twitter feed. Here you will be able you to see every project that exists and choose the ones you want to work with.
+
 ### 3.21 HWSet
 
-If you would like to check in or checkout hardware for a project, please type in the amount you would like to check in or check out in the HWSet you want to take from or add to. Then click check in or check out to update the quantity. Please note that you will not be able to check our more hardware than available or check in more hardware such that the total would exceed 100.
+If you would like to check in or check out hardware for a project, please type in the amount you would like to check in or check out in the HWSet you want to take from or add to. Then click check in or check out to update the quantity. Please note that you will not be able to check out more hardware than available or check in more hardware such that the total would exceed 100.
 
 ### 3.22 Join/Leave Project
 
-If you would like join a project and work with it, please click the join button for the project. If you are no longer planning on working with a project, please click the leave button.
+If you would like to join a project and work with it, please click the join button for the project. If you are no longer planning on working on a project, please click the left button.
