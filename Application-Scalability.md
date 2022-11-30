@@ -1,0 +1,11 @@
+# Web UI Scalability
+* We chose to use MongoDB for our DB and organized our DB into 2 collections: projects and users
+* In the project collection we have a different document for each different project and its relevant information
+* In each user collection we have a different document containing the user’s username and encrypted password and userID
+
+* # Database Scalability
+* By having our information organized as such, we are able to add as many projects and users to the database and pull information from these documents reusing the code to add/get information
+* As our collections gets larger, it will get slower to search through it, but we can do a few things to increase scalability and speed:
+** Compress information within our documents
+** Add a custom method to search through documents faster
+*** ex: Add an extra attribute that contains the numeric value of the first letter of a username/project (a=1, b=2, c=3, etc.), so we only have to search through projects/usernames that contain the first correct letter
