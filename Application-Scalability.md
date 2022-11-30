@@ -1,6 +1,12 @@
-# Web UI Scalability
+# Web UI/Backend Scalability
 * Creating components in React has by far helped the most with scalability in our Web UI
 * Components created: HWSet, Join, Login, Popups, Projects, ProjectsForm, ProjectsList, SignUp
+* For many of the components it is easy to add a new function or element such as a button or input in react
+* Creating the functionality of those elements however requires the creation of a new API or reuse of existing API
+* For example to create a button to edit the description you would need to add a new button and API to edit the description through the backend
+* For scalability of API we could make calls to data more efficient
+* Scaling up in terms of more pages and components and reusing components for different pages. For example, a header is used on every page
+
 
 # Database Scalability
 * We chose to use MongoDB for our DB and organized our DB into 2 collections: projects and users
