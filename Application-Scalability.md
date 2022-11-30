@@ -10,4 +10,7 @@
 * As our collections gets larger, it will get slower to search through it, but we can do a few things to increase scalability and speed:
     * Compress information within our documents
     * Add a custom method to search through documents faster
-    * Ex: Add an extra attribute that contains the numeric value of the first letter of a username/project (a=1, b=2, c=3, etc.), so we only have to search through projects/usernames that contain the first correct letter
+    * Ex: Add an extra attribute that contains the numeric value of the first letter of a username/project (a=1, b=2, c=3, etc.), so we only have to search through projects/usernames that cont
+![Screen Shot 2022-11-30 at 5 33 22 PM](https://user-images.githubusercontent.com/61858661/204930631-f6c1c913-dc9e-4719-973f-b743242fc349.png)
+ain the first correct letter
+
