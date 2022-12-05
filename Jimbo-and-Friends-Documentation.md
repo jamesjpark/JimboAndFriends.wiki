@@ -45,3 +45,11 @@ If you would like to check in or check out hardware for a project, please type i
 ### 3.22 Join/Leave Project
 
 If you would like to join a project and work with it, please click the join button for the project. If you are no longer planning on working on a project, please click the left button.
+
+### 3.23 Edit Project Name and Description
+
+On an existing project, click on the edit icon to edit the project's name and description. Edit the name and description as desired, and click update project to ensure that the project is updated successfully.
+
+### 3.24 Delete Project
+
+On an existing project, click the "x" icon to delete the project.
